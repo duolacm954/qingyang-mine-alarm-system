@@ -3,6 +3,9 @@
 > 深部矿井多源感知 · 实时监测 · 阈值报警 · AI 辅助研判  
 > 课程设计 / 人机交互演示原型 · **李守慧 2026741137**
 
+**在线演示：** <https://keknnai.github.io/qingyang-mine-alarm-system/>  
+**GitHub 仓库：** <https://github.com/keknnai/qingyang-mine-alarm-system>
+
 ![系统总览](preview/main-view.png)
 
 ## 一、项目定位
