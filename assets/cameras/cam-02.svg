@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#131b20"/><stop offset="0.55" stop-color="#1d2528"/><stop offset="1" stop-color="#0d1214"/>
+    </linearGradient>
+    <linearGradient id="wallL" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#141b1e"/><stop offset="1" stop-color="#3e484a"/>
+    </linearGradient>
+    <linearGradient id="wallR" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#3e484a"/><stop offset="1" stop-color="#141b1e"/>
+    </linearGradient>
+    <linearGradient id="floor2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#40494a"/><stop offset="1" stop-color="#101618"/>
+    </linearGradient>
+    <radialGradient id="lamp2" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ffd38b" stop-opacity="0.75"/><stop offset="1" stop-color="#ffd38b" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="vig2" cx="0.5" cy="0.5" r="0.75">
+      <stop offset="0.35" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="0.62"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg2)"/>
+  <!-- tunnel perspective -->
+  <path d="M0 0 L800 0 L540 200 L260 200 Z" fill="#0d1316"/>
+  <path d="M0 0 L260 200 L260 300 L0 450 Z" fill="url(#wallL)"/>
+  <path d="M800 0 L540 200 L540 300 L800 450 Z" fill="url(#wallR)"/>
+  <path d="M260 300 L540 300 L800 450 L0 450 Z" fill="url(#floor2)"/>
+  <!-- far portal -->
+  <rect x="292" y="190" width="216" height="120" fill="#070b0d"/>
+  <rect x="318" y="208" width="164" height="94" rx="3" fill="#172224" stroke="#46575c" stroke-width="4"/>
+  <rect x="333" y="221" width="134" height="74" fill="#0b1215"/>
+  <path d="M340 295 C365 275 430 272 465 292" fill="none" stroke="#33464a" stroke-width="5" opacity="0.7"/>
+  <!-- ribs on walls -->
+  <g stroke="#0b1113" stroke-opacity="0.6" stroke-width="10">
+    <path d="M35 70 L35 430"/><path d="M95 95 L95 415"/><path d="M150 130 L150 385"/><path d="M205 160 L205 345"/><path d="M765 70 L765 430"/><path d="M705 95 L705 415"/><path d="M650 130 L650 385"/><path d="M595 160 L595 345"/>
+  </g>
+  <g stroke="#5e6a6c" stroke-opacity="0.28" stroke-width="2">
+    <path d="M40 75 L40 155"/><path d="M100 100 L100 170"/><path d="M155 135 L155 195"/>
+    <path d="M760 75 L760 155"/><path d="M700 100 L700 170"/><path d="M645 135 L645 195"/>
+  </g>
+  <!-- overhead beams -->
+  <g fill="#0c1214">
+    <path d="M0 0 L120 0 L300 190 L270 200 Z"/>
+    <path d="M800 0 L680 0 L500 190 L530 200 Z"/>
+    <rect x="250" y="185" width="300" height="12" fill="#303a3d"/>
+  </g>
+  <!-- lamps -->
+  <g>
+    <circle cx="366" cy="184" r="70" fill="url(#lamp2)" opacity="0.8"/>
+    <rect x="346" y="176" width="40" height="12" rx="3" fill="#ffe0a0"/>
+    <circle cx="366" cy="210" r="34" fill="url(#lamp2)" opacity="0.6"/>
+    <circle cx="436" cy="230" r="30" fill="url(#lamp2)" opacity="0.45"/>
+    <circle cx="208" cy="158" r="40" fill="url(#lamp2)" opacity="0.6"/>
+    <circle cx="596" cy="158" r="40" fill="url(#lamp2)" opacity="0.6"/>
+    <circle cx="95" cy="110" r="34" fill="url(#lamp2)" opacity="0.5"/>
+    <circle cx="705" cy="110" r="34" fill="url(#lamp2)" opacity="0.5"/>
+  </g>
+  <g fill="#ffdfa0">
+    <circle cx="207" cy="148" r="4"/><circle cx="595" cy="148" r="4"/>
+    <circle cx="95" cy="102" r="3"/><circle cx="705" cy="102" r="3"/>
+  </g>
+  <!-- rails -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M330 315 L180 450" stroke="#0d1214" stroke-width="8"/>
+    <path d="M470 315 L620 450" stroke="#0d1214" stroke-width="8"/>
+    <path d="M338 315 L200 450" stroke="#c2a66f" stroke-width="2" opacity="0.68"/>
+    <path d="M462 315 L600 450" stroke="#c2a66f" stroke-width="2" opacity="0.68"/>
+    <path d="M352 305 L448 305" stroke="#9c875e" stroke-width="2" opacity="0.6"/>
+    <path d="M312 333 L488 333" stroke="#746144" stroke-width="2" opacity="0.45"/>
+    <path d="M246 385 L554 385" stroke="#746144" stroke-width="2" opacity="0.35"/>
+  </g>
+  <!-- mine cart -->
+  <g transform="translate(390 273)">
+    <path d="M-60 0 L60 0 L45 64 L-45 64 Z" fill="#394448" stroke="#879395" stroke-width="2"/>
+    <path d="M-52 8 L52 8 L43 43 L-43 43 Z" fill="#1e272a"/>
+    <path d="M-43 43 L43 43 L34 63 L-34 63 Z" fill="#252f32"/>
+    <circle cx="-64" cy="18" r="8" fill="#101618" stroke="#5a6769" stroke-width="2"/>
+    <circle cx="64" cy="18" r="8" fill="#101618" stroke="#5a6769" stroke-width="2"/>
+    <circle cx="-69" cy="65" r="8" fill="#101618" stroke="#4e5a5c" stroke-width="2"/>
+    <circle cx="69" cy="65" r="8" fill="#101618" stroke="#4e5a5c" stroke-width="2"/>
+    <path d="M-35 -14 L-20 -42 L20 -42 L35 -14 Z" fill="#1c2427"/>
+    <circle cx="0" cy="-33" r="5" fill="#efbd6c"/>
+  </g>
+  <!-- worker silhouette -->
+  <g transform="translate(560 330)">
+    <circle cx="0" cy="0" r="12" fill="#0f1619"/>
+    <path d="M-10 -4 Q0 -18 11 -4" fill="#e4b55d"/>
+    <rect x="-11" y="11" width="22" height="41" rx="6" fill="#11191c"/>
+    <path d="M-8 50 L-13 84 M9 50 L15 84" stroke="#11191c" stroke-width="8" stroke-linecap="round"/>
+    <rect x="10" y="18" width="26" height="7" rx="3" fill="#11191c" transform="rotate(14 10 18)"/>
+    <circle cx="37" cy="25" r="4" fill="#ffdd9c"/>
+  </g>
+  <!-- overhead pipes -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M0 45 C130 35 220 58 290 105" stroke="#a07b4a" stroke-width="8" opacity="0.65"/>
+    <path d="M800 45 C670 35 575 58 505 105" stroke="#7b602f" stroke-width="8" opacity="0.65"/>
+    <path d="M0 28 C150 18 260 40 300 80" stroke="#334447" stroke-width="5" opacity="0.9"/>
+    <path d="M800 28 C650 18 540 40 500 80" stroke="#334447" stroke-width="5" opacity="0.9"/>
+  </g>
+  <!-- wet floor reflections -->
+  <g opacity="0.25" fill="#a98f62">
+    <ellipse cx="210" cy="410" rx="80" ry="8"/><ellipse cx="590" cy="420" rx="95" ry="9"/>
+    <ellipse cx="410" cy="370" rx="100" ry="7"/>
+  </g>
+  <rect x="0" y="0" width="800" height="450" fill="url(#vig2)"/>
+  <g opacity="0.06" fill="#fff">
+    <rect x="0" y="8" width="800" height="1"/><rect x="0" y="16" width="800" height="1"/><rect x="0" y="24" width="800" height="1"/><rect x="0" y="32" width="800" height="1"/>
+  </g>
+  <text x="50" y="415" font-family="Microsoft YaHei, sans-serif" font-size="17" fill="#d6c29a" opacity="0.45">井底车场 · -900m</text>
+</svg>

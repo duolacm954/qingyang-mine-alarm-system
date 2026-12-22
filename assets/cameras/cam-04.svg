@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <defs>
+    <linearGradient id="bg4" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#141b1d"/><stop offset="0.6" stop-color="#252d2d"/><stop offset="1" stop-color="#0b0f10"/>
+    </linearGradient>
+    <linearGradient id="rock4" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#514538"/><stop offset="0.5" stop-color="#352d26"/><stop offset="1" stop-color="#1a1614"/>
+    </linearGradient>
+    <linearGradient id="metal4" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7a8586"/><stop offset="1" stop-color="#20282a"/>
+    </linearGradient>
+    <radialGradient id="lamp4" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ffd38b" stop-opacity="0.8"/><stop offset="1" stop-color="#ffd38b" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="vig4" cx="0.5" cy="0.5" r="0.78">
+      <stop offset="0.4" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="0.58"/>
+    </radialGradient>
+    <pattern id="dust4" width="23" height="23" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r="1" fill="#cab893" opacity="0.16"/><circle cx="15" cy="15" r="0.8" fill="#cab893" opacity="0.12"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg4)"/>
+  <!-- tunnel shell -->
+  <path d="M0 0 L800 0 L800 450 L0 450 Z" fill="#141a1c"/>
+  <path d="M0 110 L200 85 L600 85 L800 110 L800 370 L600 395 L200 395 L0 370 Z" fill="url(#rock4)"/>
+  <path d="M0 370 L200 395 L600 395 L800 370 L800 450 L0 450 Z" fill="#101617"/>
+  <path d="M0 0 L800 0 L800 110 L600 85 L200 85 L0 110 Z" fill="#1e2729"/>
+  <!-- heading face -->
+  <path d="M228 132 L572 132 L572 382 L228 382 Z" fill="#2d2924"/>
+  <path d="M252 160 L548 160 L548 358 L252 358 Z" fill="#3b342c"/>
+  <g stroke="#87755d" stroke-opacity="0.25" stroke-width="3">
+    <path d="M280 170 L340 230"/><path d="M330 180 L380 260"/><path d="M365 162 L430 240"/><path d="M300 300 L380 335"/>
+    <path d="M450 170 L500 225"/><path d="M480 200 L520 270"/><path d="M430 250 L500 310"/><path d="M470 320 L535 350"/>
+  </g>
+  <g stroke="#0f0c0a" stroke-opacity="0.55" stroke-width="2">
+    <path d="M260 200 L300 210"/><path d="M500 180 L540 195"/><path d="M290 340 L340 330"/><path d="M450 360 L520 345"/>
+  </g>
+  <!-- roof mesh and rock bolts -->
+  <g stroke="#7c8888" stroke-opacity="0.35" stroke-width="2">
+    <path d="M180 118 L620 118"/><path d="M200 106 L600 106"/><path d="M230 130 L570 130"/>
+    <path d="M210 86 L210 150"/><path d="M310 86 L310 150"/><path d="M410 86 L410 150"/><path d="M510 86 L510 150"/><path d="M610 86 L610 150"/>
+  </g>
+  <g stroke="#b0a07c" stroke-width="2">
+    <path d="M300 132 L300 152"/><path d="M400 132 L400 152"/><path d="M500 132 L500 152"/>
+    <circle cx="300" cy="132" r="4" fill="#c9b892"/><circle cx="400" cy="132" r="4" fill="#c9b892"/><circle cx="500" cy="132" r="4" fill="#c9b892"/>
+  </g>
+  <!-- ventilation duct -->
+  <g>
+    <path d="M70 78 C240 58 550 58 730 78 L730 115 C550 96 240 96 70 115 Z" fill="#37484b" stroke="#8f9d9d" stroke-width="2"/>
+    <path d="M90 92 C260 74 540 74 710 92" fill="none" stroke="#96a5a5" stroke-opacity="0.5" stroke-width="3" stroke-dasharray="10 12"/>
+    <rect x="68" y="78" width="15" height="38" fill="#12191b"/>
+  </g>
+  <!-- roadheader -->
+  <g transform="translate(300 270)">
+    <!-- body -->
+    <path d="M-105 45 L95 45 L120 85 L-125 85 Z" fill="#2c3638" stroke="#8e9a9a" stroke-width="2"/>
+    <path d="M-72 45 L-50 -12 L85 -12 L112 45 Z" fill="#3c494b" stroke="#a0aaaa" stroke-width="2"/>
+    <rect x="-35" y="0" width="78" height="35" rx="3" fill="#1f282b"/>
+    <rect x="54" y="-8" width="32" height="45" rx="3" fill="#222b2d"/>
+    <circle cx="78" cy="18" r="10" fill="#111719" stroke="#d1a257" stroke-width="2"/>
+    <circle cx="78" cy="18" r="4" fill="#e5b667"/>
+    <!-- arm and cutting head -->
+    <path d="M-72 15 L-152 -32" stroke="#8c9797" stroke-width="18" stroke-linecap="round"/>
+    <path d="M-72 15 L-152 -32" stroke="#30393b" stroke-width="10" stroke-linecap="round"/>
+    <circle cx="-162" cy="-39" r="29" fill="#323d3f" stroke="#d2a45a" stroke-width="3"/>
+    <g fill="#c7a567">
+      <path d="M-183 -53 L-174 -43 L-184 -32 Z"/><path d="M-163 -68 L-158 -55 L-143 -59 Z"/><path d="M-141 -50 L-151 -44 L-142 -33 Z"/><path d="M-172 -20 L-164 -30 L-154 -22 Z"/>
+    </g>
+    <circle cx="-162" cy="-39" r="8" fill="#1a2022"/>
+    <!-- tracks -->
+    <path d="M-126 88 L112 88" stroke="#151b1d" stroke-width="16"/>
+    <path d="M-126 88 L112 88" stroke="#7c8584" stroke-width="2" stroke-dasharray="8 8"/>
+    <circle cx="-102" cy="104" r="14" fill="#101618" stroke="#687576" stroke-width="2"/>
+    <circle cx="82" cy="104" r="14" fill="#101618" stroke="#687576" stroke-width="2"/>
+    <!-- lights -->
+    <circle cx="70" cy="2" r="8" fill="#ffe0a2"/>
+    <circle cx="70" cy="2" r="38" fill="url(#lamp4)"/>
+    <circle cx="-88" cy="-97" r="30" fill="url(#lamp4)"/>
+    <circle cx="160" cy="110" r="52" fill="url(#lamp4)" opacity="0.6"/>
+  </g>
+  <!-- conveyor / muck pile -->
+  <path d="M500 380 C580 350 650 360 740 397 L740 450 L480 450 Z" fill="#2a2520"/>
+  <g fill="#514538">
+    <circle cx="575" cy="390" r="17"/><circle cx="625" cy="380" r="20"/><circle cx="680" cy="398" r="15"/><circle cx="540" cy="409" r="12"/>
+  </g>
+  <!-- pipes -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M90 200 L180 200 L180 360" stroke="#6e7d80" stroke-width="9"/>
+    <path d="M90 200 L180 200 L180 360" stroke="#202a2c" stroke-width="4"/>
+    <path d="M630 160 L720 160 L720 385" stroke="#8c7045" stroke-width="10"/>
+    <path d="M630 160 L720 160 L720 385" stroke="#2d2418" stroke-width="4"/>
+  </g>
+  <!-- worker -->
+  <g transform="translate(655 310)">
+    <circle cx="0" cy="0" r="12" fill="#0d1417"/>
+    <path d="M-10 -4 Q0 -18 11 -4" fill="#efbf63"/>
+    <rect x="-10" y="12" width="20" height="38" rx="5" fill="#10181b"/>
+    <path d="M-8 48 L-12 78 M8 48 L13 78" stroke="#10181b" stroke-width="8" stroke-linecap="round"/>
+    <path d="M10 22 L30 31" stroke="#10181b" stroke-width="6" stroke-linecap="round"/>
+  </g>
+  <circle cx="655" cy="296" r="28" fill="url(#lamp4)" opacity="0.5"/>
+  <g>
+    <circle cx="160" cy="120" r="56" fill="url(#lamp4)" opacity="0.7"/>
+    <circle cx="160" cy="120" r="6" fill="#ffe0a2"/>
+    <circle cx="450" cy="45" r="72" fill="url(#lamp4)" opacity="0.45"/>
+    <rect x="425" y="36" width="50" height="10" rx="3" fill="#ffdf9b"/>
+  </g>
+  <rect width="800" height="450" fill="url(#dust4)"/>
+  <rect x="0" y="0" width="800" height="450" fill="url(#vig4)"/>
+  <g opacity="0.055" fill="#fff">
+    <rect x="0" y="7" width="800" height="1"/><rect x="0" y="15" width="800" height="1"/><rect x="0" y="23" width="800" height="1"/><rect x="0" y="31" width="800" height="1"/>
+  </g>
+</svg>

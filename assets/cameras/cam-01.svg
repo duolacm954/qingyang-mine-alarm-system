@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <defs>
+    <linearGradient id="sky1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0b141b"/><stop offset="0.55" stop-color="#26333b"/><stop offset="1" stop-color="#6b512f"/>
+    </linearGradient>
+    <linearGradient id="ground1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4a3b2a"/><stop offset="1" stop-color="#181512"/>
+    </linearGradient>
+    <linearGradient id="steel1" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#1d2529"/><stop offset="0.5" stop-color="#687277"/><stop offset="1" stop-color="#1d2529"/>
+    </linearGradient>
+    <radialGradient id="lamp1" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ffd48a" stop-opacity="0.65"/><stop offset="1" stop-color="#ffd48a" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="vig1" cx="0.5" cy="0.5" r="0.75">
+      <stop offset="0.4" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="0.55"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#sky1)"/>
+  <circle cx="655" cy="70" r="34" fill="#f0dcae" opacity="0.32"/>
+  <circle cx="655" cy="70" r="17" fill="#f6e7bd" opacity="0.45"/>
+  <path d="M0 300 C90 260 150 275 210 258 C300 234 330 265 400 252 C500 236 560 262 630 248 C700 234 755 250 800 240 L800 350 L0 350 Z" fill="#182126"/>
+  <path d="M0 330 C110 302 200 315 280 302 C380 288 470 311 555 298 C650 284 730 302 800 292 L800 450 L0 450 Z" fill="url(#ground1)"/>
+  <path d="M0 345 C160 330 300 338 450 332 C600 326 720 336 800 330" fill="none" stroke="#b5945b" stroke-opacity="0.35" stroke-width="2"/>
+  <!-- headframe -->
+  <g transform="translate(270 0)">
+    <path d="M-82 318 L-56 130 L56 130 L82 318" fill="none" stroke="#9da6a8" stroke-width="8" stroke-linejoin="round"/>
+    <path d="M-56 130 L0 224 L56 130" fill="none" stroke="#637075" stroke-width="5"/>
+    <path d="M-68 230 L68 230 M-60 180 L60 180" stroke="#707c80" stroke-width="3"/>
+    <circle cx="-28" cy="126" r="23" fill="#1b2225" stroke="#c7a568" stroke-width="4"/>
+    <circle cx="28" cy="126" r="23" fill="#1b2225" stroke="#c7a568" stroke-width="4"/>
+    <circle cx="-28" cy="126" r="7" fill="#e5c17b"/>
+    <circle cx="28" cy="126" r="7" fill="#e5c17b"/>
+    <path d="M0 126 L0 318" stroke="#d6b474" stroke-width="2" stroke-dasharray="5 5" opacity="0.8"/>
+    <rect x="-54" y="230" width="27" height="85" fill="#293237"/>
+    <rect x="28" y="230" width="27" height="85" fill="#293237"/>
+    <path d="M-55 230 L-40 200 L-27 230 Z" fill="#354148"/>
+    <path d="M28 230 L43 200 L56 230 Z" fill="#354148"/>
+    <circle cx="-85" cy="116" r="7" fill="#ffd48a"/>
+    <circle cx="85" cy="116" r="7" fill="#ffd48a"/>
+    <circle cx="-85" cy="116" r="40" fill="url(#lamp1)"/>
+    <circle cx="85" cy="116" r="40" fill="url(#lamp1)"/>
+  </g>
+  <!-- winding house -->
+  <g>
+    <rect x="390" y="245" width="190" height="100" fill="#242e32" stroke="#3f4c50" stroke-width="2"/>
+    <path d="M372 245 L485 175 L598 245 Z" fill="#2a363b" stroke="#4a5a60" stroke-width="2"/>
+    <rect x="420" y="275" width="36" height="37" fill="#f2c06d" opacity="0.7"/>
+    <rect x="472" y="275" width="36" height="37" fill="#e4b05c" opacity="0.5"/>
+    <rect x="524" y="272" width="32" height="73" fill="#12191c"/>
+    <rect x="560" y="290" width="8" height="18" fill="#b7d0d4" opacity="0.35"/>
+    <rect x="400" y="244" width="170" height="8" fill="#131a1d"/>
+    <circle cx="445" cy="235" r="5" fill="#ffd48a"/>
+    <circle cx="445" cy="235" r="39" fill="url(#lamp1)"/>
+    <text x="410" y="365" font-family="Microsoft YaHei, sans-serif" font-size="15" fill="#d5bd8a" opacity="0.8">庆阳矿区</text>
+  </g>
+  <!-- conveyor / road -->
+  <g>
+    <path d="M90 375 L370 340 L790 380" fill="none" stroke="#1e2629" stroke-width="19"/>
+    <path d="M90 375 L370 340 L790 380" fill="none" stroke="#8e7e61" stroke-width="2" stroke-dasharray="10 9" opacity="0.7"/>
+    <path d="M90 393 L370 358 L790 398" fill="none" stroke="#13191b" stroke-width="14"/>
+    <path d="M110 405 L360 375 L490 390" fill="none" stroke="#b6a17b" stroke-width="2" opacity="0.35"/>
+  </g>
+  <!-- small figures -->
+  <g fill="#0b1012">
+    <circle cx="610" cy="327" r="9"/><rect x="602" y="336" width="16" height="30" rx="4"/>
+    <path d="M602 346 L590 370 M618 346 L630 370" stroke="#0b1012" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="660" cy="322" r="8"/><rect x="652" y="330" width="15" height="27" rx="4"/>
+    <path d="M652 340 L642 360 M668 340 L678 360" stroke="#0b1012" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <g fill="#f7c36a" opacity="0.8">
+    <circle cx="610" cy="318" r="7"/><circle cx="660" cy="314" r="6"/>
+  </g>
+  <!-- foreground lamp -->
+  <circle cx="74" cy="164" r="58" fill="url(#lamp1)" opacity="0.7"/>
+  <circle cx="74" cy="164" r="5" fill="#ffe0a0"/>
+  <rect x="0" y="0" width="800" height="450" fill="url(#vig1)"/>
+  <g opacity="0.055" fill="#fff">
+    <rect x="0" y="0" width="800" height="1"/><rect x="0" y="4" width="800" height="1"/><rect x="0" y="8" width="800" height="1"/>
+    <rect x="0" y="12" width="800" height="1"/><rect x="0" y="16" width="800" height="1"/><rect x="0" y="20" width="800" height="1"/>
+  </g>
+</svg>

@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <defs>
+    <linearGradient id="bg5" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#11191d"/><stop offset="0.55" stop-color="#1d282c"/><stop offset="1" stop-color="#090e10"/>
+    </linearGradient>
+    <linearGradient id="wall5" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#273437"/><stop offset="1" stop-color="#11191c"/>
+    </linearGradient>
+    <linearGradient id="pump5" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#53696c"/><stop offset="1" stop-color="#172225"/>
+    </linearGradient>
+    <linearGradient id="water5" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1c4659" stop-opacity="0.85"/><stop offset="1" stop-color="#07131a" stop-opacity="0.9"/>
+    </linearGradient>
+    <radialGradient id="lamp5" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#c9fff1" stop-opacity="0.55"/><stop offset="1" stop-color="#c9fff1" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="beam5" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#bff6e8" stop-opacity="0.1"/><stop offset="1" stop-color="#bff6e8" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="vig5" cx="0.5" cy="0.5" r="0.78">
+      <stop offset="0.4" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="0.6"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg5)"/>
+  <!-- room -->
+  <path d="M0 0 L800 0 L800 450 L0 450 Z" fill="#11191c"/>
+  <rect x="0" y="60" width="800" height="265" fill="url(#wall5)"/>
+  <path d="M0 325 L800 325 L800 450 L0 450 Z" fill="#0b1114"/>
+  <!-- wall panels and pipes -->
+  <g stroke="#0a1012" stroke-opacity="0.8" stroke-width="4">
+    <path d="M0 120 L800 120"/><path d="M0 220 L800 220"/><path d="M0 305 L800 305"/>
+  </g>
+  <g stroke="#4e6265" stroke-opacity="0.4" stroke-width="2">
+    <path d="M20 125 L780 125"/><path d="M20 225 L780 225"/><path d="M20 310 L780 310"/>
+  </g>
+  <!-- head pipes -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M0 150 L100 150 L100 210 L170 210" stroke="#7a8c8e" stroke-width="19"/>
+    <path d="M0 150 L100 150 L100 210 L170 210" stroke="#263337" stroke-width="11"/>
+    <path d="M0 178 L72 178 L72 235 L170 235" stroke="#a7814e" stroke-width="13"/>
+    <path d="M0 178 L72 178 L72 235 L170 235" stroke="#362a1b" stroke-width="6"/>
+    <path d="M560 90 L560 330" stroke="#6f8588" stroke-width="22"/>
+    <path d="M560 90 L560 330" stroke="#1e2a2d" stroke-width="13"/>
+    <path d="M540 61 L580 61 L580 92 L540 92 Z" fill="#394b4e"/>
+    <path d="M610 120 L720 120 L720 250" stroke="#9a7b4c" stroke-width="12"/>
+    <path d="M610 120 L720 120 L720 250" stroke="#392c1b" stroke-width="6"/>
+  </g>
+  <!-- water in sump -->
+  <path d="M0 330 L800 330 L800 450 L0 450 Z" fill="url(#water5)"/>
+  <g fill="none" stroke="#77b7ca" stroke-opacity="0.3" stroke-width="2">
+    <path d="M20 365 C100 350 170 378 250 364"/><path d="M270 393 C360 377 440 402 530 386"/><path d="M555 365 C630 350 710 372 790 360"/>
+  </g>
+  <!-- pump units -->
+  <g transform="translate(165 225)">
+    <ellipse cx="70" cy="150" rx="145" ry="24" fill="#060a0c" opacity="0.65"/>
+    <rect x="-10" y="95" width="165" height="52" rx="6" fill="#1c2729" stroke="#5f7376" stroke-width="2"/>
+    <circle cx="20" cy="120" r="50" fill="url(#pump5)" stroke="#809395" stroke-width="3"/>
+    <circle cx="20" cy="120" r="26" fill="#182326" stroke="#3c5053" stroke-width="2"/>
+    <circle cx="20" cy="120" r="10" fill="#0e1517" stroke="#92a5a6" stroke-width="2"/>
+    <path d="M20 120 L43 104" stroke="#b59d70" stroke-width="2"/>
+    <rect x="75" y="82" width="70" height="65" rx="6" fill="#26363a" stroke="#799093" stroke-width="2"/>
+    <rect x="86" y="92" width="48" height="21" rx="2" fill="#0d1416" stroke="#3a4e52" stroke-width="1"/>
+    <circle cx="98" cy="128" r="6" fill="#4bd6bc"/><circle cx="118" cy="128" r="6" fill="#4bd6bc"/>
+    <path d="M120 90 L150 60 L150 0" stroke="#8b9c9d" stroke-width="12" fill="none"/>
+    <path d="M120 90 L150 60 L150 0" stroke="#2a3437" stroke-width="6" fill="none"/>
+    <text x="84" y="170" font-family="Microsoft YaHei, sans-serif" font-size="12" fill="#95aaa9" opacity="0.7">1# 排水泵</text>
+  </g>
+  <g transform="translate(445 245) scale(0.92)">
+    <ellipse cx="70" cy="130" rx="135" ry="22" fill="#060a0c" opacity="0.65"/>
+    <rect x="-10" y="80" width="155" height="48" rx="6" fill="#1c2729" stroke="#5f7376" stroke-width="2"/>
+    <circle cx="20" cy="104" r="46" fill="url(#pump5)" stroke="#809395" stroke-width="3"/>
+    <circle cx="20" cy="104" r="23" fill="#182326" stroke="#3c5053" stroke-width="2"/>
+    <circle cx="20" cy="104" r="9" fill="#0e1517" stroke="#92a5a6" stroke-width="2"/>
+    <rect x="72" y="68" width="66" height="61" rx="6" fill="#26363a" stroke="#799093" stroke-width="2"/>
+    <rect x="82" y="78" width="46" height="20" rx="2" fill="#0d1416" stroke="#3a4e52" stroke-width="1"/>
+    <circle cx="94" cy="112" r="6" fill="#4bd6bc"/><circle cx="112" cy="112" r="6" fill="#b8d18b"/>
+    <path d="M115 76 L145 44 L145 -4" stroke="#8b9c9d" stroke-width="12" fill="none"/>
+    <path d="M115 76 L145 44 L145 -4" stroke="#2a3437" stroke-width="6" fill="none"/>
+    <text x="72" y="160" font-family="Microsoft YaHei, sans-serif" font-size="12" fill="#95aaa9" opacity="0.7">2# 排水泵</text>
+  </g>
+  <!-- control cabinet -->
+  <g transform="translate(640 110)">
+    <rect x="0" y="0" width="110" height="210" rx="3" fill="#263438" stroke="#6b8083" stroke-width="2"/>
+    <rect x="10" y="16" width="90" height="60" fill="#0b1214" stroke="#3f5559" stroke-width="1"/>
+    <path d="M20 54 L35 30 L48 44 L60 23 L76 49" fill="none" stroke="#4ad9c1" stroke-width="2"/>
+    <circle cx="25" cy="95" r="7" fill="#4ad9c1"/><circle cx="48" cy="95" r="7" fill="#e7b25c"/><circle cx="72" cy="95" r="7" fill="#e7584f"/>
+    <rect x="16" y="116" width="78" height="8" rx="2" fill="#374a4d"/>
+    <rect x="16" y="134" width="78" height="8" rx="2" fill="#374a4d"/>
+    <rect x="16" y="152" width="78" height="8" rx="2" fill="#374a4d"/>
+    <rect x="16" y="174" width="38" height="16" rx="2" fill="#b74e45"/>
+    <text x="65" y="187" font-family="Microsoft YaHei, sans-serif" font-size="10" fill="#9badac">排水控制</text>
+  </g>
+  <!-- water gauge board -->
+  <g transform="translate(585 105)">
+    <rect x="0" y="0" width="34" height="150" rx="3" fill="#0a1012" stroke="#5a7073" stroke-width="2"/>
+    <g stroke="#61777a" stroke-width="1">
+      <path d="M6 20 H28"/><path d="M6 45 H28"/><path d="M6 70 H28"/><path d="M6 95 H28"/><path d="M6 120 H28"/>
+    </g>
+    <rect x="7" y="93" width="20" height="50" rx="2" fill="#197b92" opacity="0.72"/>
+    <path d="M0 128 H34" stroke="#e76f5e" stroke-width="2" stroke-dasharray="3 3"/>
+    <text x="39" y="84" font-family="Microsoft YaHei, sans-serif" font-size="10" fill="#9bb0ae">水位</text>
+  </g>
+  <!-- ceiling lights -->
+  <g>
+    <circle cx="245" cy="80" r="82" fill="url(#lamp5)"/>
+    <circle cx="540" cy="80" r="82" fill="url(#lamp5)"/>
+    <circle cx="245" cy="80" r="6" fill="#e2fff6"/>
+    <circle cx="540" cy="80" r="6" fill="#e2fff6"/>
+    <path d="M185 61 L305 61 L360 330 L130 330 Z" fill="url(#beam5)"/>
+  </g>
+  <!-- floor reflections -->
+  <g opacity="0.22" fill="#8fd4d3">
+    <ellipse cx="180" cy="400" rx="120" ry="10"/><ellipse cx="500" cy="415" rx="135" ry="11"/><ellipse cx="700" cy="385" rx="85" ry="8"/>
+  </g>
+  <!-- pipe wheel -->
+  <g transform="translate(270 180)">
+    <circle cx="0" cy="0" r="34" fill="#1a2528" stroke="#a58a58" stroke-width="4"/>
+    <circle cx="0" cy="0" r="9" fill="#c9a76d"/>
+    <g stroke="#836b43" stroke-width="3">
+      <path d="M0 0 L0 -30"/><path d="M0 0 L26 15"/><path d="M0 0 L-26 15"/>
+    </g>
+  </g>
+  <rect x="0" y="0" width="800" height="450" fill="url(#vig5)"/>
+  <g opacity="0.055" fill="#fff">
+    <rect x="0" y="6" width="800" height="1"/><rect x="0" y="14" width="800" height="1"/><rect x="0" y="22" width="800" height="1"/><rect x="0" y="30" width="800" height="1"/>
+  </g>
+</svg>

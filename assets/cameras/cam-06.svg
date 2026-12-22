@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <defs>
+    <linearGradient id="bg6" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#111a1c"/><stop offset="0.6" stop-color="#223033"/><stop offset="1" stop-color="#090f11"/>
+    </linearGradient>
+    <linearGradient id="wall6" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#39494b"/><stop offset="1" stop-color="#141d1f"/>
+    </linearGradient>
+    <linearGradient id="floor6" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#323e3f"/><stop offset="1" stop-color="#0c1213"/>
+    </linearGradient>
+    <radialGradient id="lamp6" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ffe0a1" stop-opacity="0.8"/><stop offset="1" stop-color="#ffe0a1" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="duct6" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4d6667"/><stop offset="1" stop-color="#18282b"/>
+    </linearGradient>
+    <radialGradient id="vig6" cx="0.5" cy="0.5" r="0.78">
+      <stop offset="0.38" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="0.62"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg6)"/>
+  <!-- tunnel perspective -->
+  <path d="M0 0 L800 0 L800 450 L0 450 Z" fill="#151e20"/>
+  <path d="M0 0 L800 0 L560 160 L240 160 Z" fill="#10181a"/>
+  <path d="M0 0 L240 160 L240 300 L0 450 Z" fill="#293638"/>
+  <path d="M800 0 L560 160 L560 300 L800 450 Z" fill="#283537"/>
+  <path d="M240 300 L560 300 L800 450 L0 450 Z" fill="url(#floor6)"/>
+  <path d="M0 0 L800 0 L800 70 L560 190 L240 190 L0 70 Z" fill="#11191b"/>
+  <!-- far end -->
+  <rect x="276" y="167" width="248" height="150" fill="#070c0e"/>
+  <path d="M300 310 L300 210 C300 178 330 164 400 164 C470 164 500 178 500 210 L500 310 Z" fill="#172224"/>
+  <g stroke="#33484b" stroke-width="2" opacity="0.7">
+    <path d="M338 168 C326 230 326 270 338 311"/><path d="M462 168 C474 230 474 270 462 311"/><path d="M400 160 L400 311"/>
+  </g>
+  <path d="M340 300 C350 250 380 226 400 226 C420 226 450 250 460 300" fill="none" stroke="#607173" stroke-opacity="0.35" stroke-width="2"/>
+  <!-- ribs -->
+  <g stroke="#0a1113" stroke-width="11" opacity="0.7">
+    <path d="M0 55 L0 420"/><path d="M70 75 L70 405"/><path d="M135 105 L135 375"/><path d="M190 130 L190 345"/>
+    <path d="M790 60 L790 420"/><path d="M720 80 L720 405"/><path d="M655 110 L655 375"/><path d="M600 135 L600 345"/>
+  </g>
+  <g stroke="#627173" stroke-opacity="0.25" stroke-width="2">
+    <path d="M32 90 L32 200"/><path d="M100 110 L100 210"/><path d="M160 140 L160 230"/><path d="M760 90 L760 200"/><path d="M695 110 L695 210"/><path d="M630 140 L630 230"/>
+  </g>
+  <!-- ventilation duct along ceiling -->
+  <g>
+    <path d="M0 60 C170 35 630 35 800 60 L800 120 C630 94 170 94 0 120 Z" fill="url(#duct6)" stroke="#8ca1a0" stroke-width="2"/>
+    <path d="M80 84 C260 62 540 62 720 84" fill="none" stroke="#a7b8b6" stroke-width="3" stroke-dasharray="12 14" opacity="0.5"/>
+    <g stroke="#0f1517" stroke-width="6">
+      <path d="M178 50 L178 105"/><path d="M330 40 L330 96"/><path d="M485 40 L485 96"/><path d="M636 50 L636 105"/>
+    </g>
+    <path d="M0 131 C200 107 600 107 800 131" fill="none" stroke="#0d1416" stroke-width="2"/>
+  </g>
+  <!-- air flow lines -->
+  <g fill="none" stroke="#9ce8db" stroke-opacity="0.34" stroke-width="2" stroke-linecap="round">
+    <path d="M90 178 C210 152 292 158 360 186"/><path d="M120 210 C220 185 300 190 360 210"/>
+    <path d="M700 170 C590 150 505 155 444 184"/><path d="M680 220 C590 195 500 196 440 224"/>
+  </g>
+  <g fill="#a8f3e7" opacity="0.55">
+    <path d="M357 184 L374 185 L368 173 Z"/><path d="M446 183 L430 186 L437 195 Z"/>
+  </g>
+  <!-- lamps -->
+  <g>
+    <circle cx="195" cy="120" r="70" fill="url(#lamp6)" opacity="0.65"/>
+    <circle cx="195" cy="120" r="5" fill="#ffdf9d"/>
+    <circle cx="398" cy="78" r="78" fill="url(#lamp6)" opacity="0.55"/>
+    <rect x="376" y="66" width="44" height="11" rx="3" fill="#ffe1a4"/>
+    <circle cx="596" cy="120" r="70" fill="url(#lamp6)" opacity="0.6"/>
+    <circle cx="596" cy="120" r="5" fill="#ffdf9d"/>
+  </g>
+  <!-- cables -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M0 162 C180 136 300 150 374 166" stroke="#10191b" stroke-width="7" opacity="0.9"/>
+    <path d="M800 166 C630 140 510 152 436 168" stroke="#10191b" stroke-width="7" opacity="0.9"/>
+    <path d="M0 182 C170 160 280 175 330 187" stroke="#8c7047" stroke-width="5" opacity="0.65"/>
+  </g>
+  <!-- cable tray / pipes right wall -->
+  <g>
+    <path d="M640 190 L760 210 L760 390" fill="none" stroke="#65777a" stroke-width="12"/>
+    <path d="M640 190 L760 210 L760 390" fill="none" stroke="#243033" stroke-width="6"/>
+    <path d="M690 180 L690 405" stroke="#8a9b9c" stroke-width="4" opacity="0.45"/>
+    <path d="M720 176 L720 410" stroke="#6c5d44" stroke-width="4" opacity="0.6"/>
+  </g>
+  <!-- signs -->
+  <g transform="translate(84 235)">
+    <rect x="0" y="0" width="120" height="47" rx="3" fill="#1c2426" stroke="#b89e64" stroke-width="2"/>
+    <text x="60" y="21" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="15" fill="#e3cd9f">回风巷</text>
+    <text x="60" y="39" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="10" fill="#b9aa88">-900m · 禁止烟火</text>
+  </g>
+  <!-- worker with self-rescuer -->
+  <g transform="translate(470 300)">
+    <circle cx="0" cy="0" r="13" fill="#0c1416"/>
+    <path d="M-11 -4 Q0 -20 12 -4" fill="#ecc066"/>
+    <rect x="-12" y="13" width="24" height="42" rx="6" fill="#10191c"/>
+    <path d="M-9 52 L-14 82 M9 52 L15 82" stroke="#10191c" stroke-width="8" stroke-linecap="round"/>
+    <path d="M12 22 L34 30" stroke="#10191c" stroke-width="6" stroke-linecap="round"/>
+    <rect x="18" y="22" width="13" height="20" rx="3" fill="#b83d35"/>
+    <circle cx="0" cy="7" r="4" fill="#db5b4b"/>
+  </g>
+  <circle cx="470" cy="286" r="34" fill="url(#lamp6)" opacity="0.55"/>
+  <!-- wet floor -->
+  <g opacity="0.24" fill="#a8a181">
+    <ellipse cx="170" cy="406" rx="110" ry="9"/><ellipse cx="560" cy="424" rx="140" ry="11"/><ellipse cx="398" cy="376" rx="90" ry="7"/>
+  </g>
+  <rect x="0" y="0" width="800" height="450" fill="url(#vig6)"/>
+  <g opacity="0.055" fill="#fff">
+    <rect x="0" y="7" width="800" height="1"/><rect x="0" y="15" width="800" height="1"/><rect x="0" y="23" width="800" height="1"/><rect x="0" y="31" width="800" height="1"/>
+  </g>
+</svg>

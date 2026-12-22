@@ -1,0 +1,232 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" role="img" aria-label="庆阳矿区模拟深井监测剖面示意图">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#101c24"/>
+      <stop offset="0.62" stop-color="#1d2b33"/>
+      <stop offset="1" stop-color="#3b3030"/>
+    </linearGradient>
+    <linearGradient id="rock" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#241c18"/>
+      <stop offset="0.32" stop-color="#1c1715"/>
+      <stop offset="0.66" stop-color="#151211"/>
+      <stop offset="1" stop-color="#0c0b0b"/>
+    </linearGradient>
+    <linearGradient id="tunnel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5b6365"/>
+      <stop offset="0.18" stop-color="#343b3e"/>
+      <stop offset="1" stop-color="#1b2022"/>
+    </linearGradient>
+    <linearGradient id="shaft" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#15191b"/>
+      <stop offset="0.45" stop-color="#485054"/>
+      <stop offset="1" stop-color="#161b1d"/>
+    </linearGradient>
+    <linearGradient id="surface" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#392b22"/>
+      <stop offset="1" stop-color="#1b1613"/>
+    </linearGradient>
+    <linearGradient id="lamp" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffd591" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#ffd591" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#f7c66c" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#f7c66c" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="strata" width="34" height="17" patternUnits="userSpaceOnUse">
+      <path d="M0 17 L17 0 L34 17" fill="none" stroke="#ffffff" stroke-opacity="0.018" stroke-width="1"/>
+    </pattern>
+    <pattern id="groundHatch" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(35)">
+      <line x1="0" y1="0" x2="0" y2="12" stroke="#c7a576" stroke-opacity="0.16" stroke-width="1"/>
+    </pattern>
+    <pattern id="hazard" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="14" height="14" fill="#e9b34c"/>
+      <rect width="7" height="14" fill="#1a1815"/>
+    </pattern>
+    <filter id="softGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="tinyGlow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="2.2" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- 背景与地表 -->
+  <rect width="900" height="600" fill="#0b1014"/>
+  <rect x="0" y="0" width="900" height="120" fill="url(#sky)"/>
+  <circle cx="770" cy="34" r="16" fill="#d7c7a5" opacity="0.18"/>
+  <circle cx="770" cy="34" r="9" fill="#f0dfbd" opacity="0.34"/>
+  <path d="M0 112 C90 82 150 96 225 90 C320 82 365 104 450 97 C540 90 610 108 700 92 C780 78 850 95 900 88 L900 128 L0 128 Z" fill="#12191d"/>
+  <path d="M0 120 C120 105 240 116 340 110 C470 102 600 116 700 109 C790 103 850 110 900 105 L900 140 L0 140 Z" fill="#1e1915"/>
+  <rect x="0" y="120" width="900" height="28" fill="url(#surface)"/>
+  <rect x="0" y="120" width="900" height="14" fill="url(#groundHatch)" opacity="0.8"/>
+  <path d="M0 120 L900 120" stroke="#d4aa70" stroke-opacity="0.36" stroke-width="1.2"/>
+
+  <!-- 地表建筑：主井井架 -->
+  <g transform="translate(160 0)">
+    <ellipse cx="0" cy="16" rx="84" ry="10" fill="#07090a" opacity="0.55"/>
+    <rect x="-52" y="-3" width="104" height="25" rx="2" fill="#24292c" stroke="#394246" stroke-width="1"/>
+    <path d="M-38 22 L-30 -80 L30 -80 L38 22" fill="none" stroke="#80898b" stroke-width="4"/>
+    <path d="M-30 -80 L0 -24 L30 -80" fill="none" stroke="#5c6669" stroke-width="3"/>
+    <circle cx="-14" cy="-58" r="11" fill="#20272a" stroke="#b9a071" stroke-width="2"/>
+    <circle cx="-14" cy="-58" r="3.4" fill="#d8b879"/>
+    <circle cx="14" cy="-58" r="11" fill="#20272a" stroke="#b9a071" stroke-width="2"/>
+    <circle cx="14" cy="-58" r="3.4" fill="#d8b879"/>
+    <path d="M0 -58 L0 20" stroke="#c8ad7a" stroke-width="1.1" stroke-dasharray="3 3" opacity="0.85"/>
+    <rect x="-58" y="-18" width="18" height="18" fill="url(#hazard)" opacity="0.75"/>
+    <rect x="40" y="-18" width="18" height="18" fill="url(#hazard)" opacity="0.75"/>
+    <rect x="-54" y="12" width="108" height="6" fill="#0b0e0f"/>
+    <rect x="-76" y="-80" width="14" height="80" fill="#23292d" opacity="0.85"/>
+    <circle cx="-69" cy="-83" r="5" fill="#e7b85e" filter="url(#tinyGlow)"/>
+  </g>
+  <!-- 提升机房 -->
+  <g transform="translate(232 98)">
+    <path d="M0 22 L0 -34 L58 -34 L58 22 Z" fill="#233035" stroke="#3e4b4f" stroke-width="1"/>
+    <path d="M-12 -34 L29 -57 L70 -34 Z" fill="#2a3538" stroke="#455155" stroke-width="1"/>
+    <rect x="12" y="-15" width="14" height="14" fill="#d7b36a" opacity="0.72"/>
+    <rect x="36" y="-15" width="14" height="14" fill="#d7b36a" opacity="0.55"/>
+    <rect x="26" y="3" width="12" height="19" fill="#111719"/>
+    <path d="M26 49 L34 49 L38 68 L22 68 Z" fill="#171d1f"/>
+    <circle cx="13" cy="-30" r="4" fill="#ffcd82" filter="url(#tinyGlow)"/>
+  </g>
+  <!-- 副井井架 -->
+  <g transform="translate(740 0)">
+    <ellipse cx="0" cy="16" rx="62" ry="8" fill="#07090a" opacity="0.5"/>
+    <rect x="-38" y="-2" width="76" height="20" fill="#22282b" stroke="#394246" stroke-width="1"/>
+    <path d="M-27 18 L-22 -58 L22 -58 L27 18" fill="none" stroke="#7f898b" stroke-width="3.2"/>
+    <path d="M-22 -58 L0 -18 L22 -58" fill="none" stroke="#5b6567" stroke-width="2.4"/>
+    <circle cx="0" cy="-44" r="9" fill="#20272a" stroke="#b9a071" stroke-width="1.8"/>
+    <circle cx="0" cy="-44" r="2.8" fill="#d8b879"/>
+    <path d="M0 -44 L0 18" stroke="#c8ad7a" stroke-width="1" stroke-dasharray="3 3" opacity="0.8"/>
+    <circle cx="-27" cy="-61" r="4.2" fill="#e7b85e" filter="url(#tinyGlow)"/>
+  </g>
+  <!-- 回风井与风机 -->
+  <g transform="translate(820 98)">
+    <rect x="-18" y="-28" width="38" height="48" fill="#223035" stroke="#3f4c50" stroke-width="1"/>
+    <path d="M-18 -28 L1 -43 L20 -28 Z" fill="#2a3639"/>
+    <circle cx="1" cy="-4" r="15" fill="#10181b" stroke="#5e6b6f" stroke-width="2"/>
+    <path d="M1 -17 L1 -4 L12 -11" fill="none" stroke="#a6b2b4" stroke-width="2"/>
+    <circle cx="1" cy="-4" r="3" fill="#c7b079"/>
+    <rect x="-29" y="-34" width="10" height="58" fill="#1b2225"/>
+    <circle cx="-24" cy="-37" r="4" fill="#ffce82" filter="url(#tinyGlow)"/>
+  </g>
+  <g>
+    <path d="M285 104 C310 78 345 82 360 104" fill="none" stroke="#2b3335" stroke-width="2"/>
+    <path d="M285 104 L360 104" stroke="#263033" stroke-width="2"/>
+    <rect x="292" y="96" width="58" height="8" fill="#222c2f"/>
+  </g>
+  <!-- 地表小树/设施 -->
+  <g fill="#1e2b23" opacity="0.9">
+    <path d="M398 119 L405 92 L412 119 Z"/><path d="M406 119 L414 96 L422 119 Z"/>
+    <path d="M470 119 L476 99 L482 119 Z"/>
+    <path d="M635 119 L642 93 L649 119 Z"/><path d="M642 119 L650 98 L658 119 Z"/>
+  </g>
+  <circle cx="300" cy="74" r="26" fill="url(#halo)"/>
+  <circle cx="533" cy="84" r="20" fill="url(#halo)"/>
+
+  <!-- 地下岩层 -->
+  <rect x="0" y="148" width="900" height="452" fill="url(#rock)"/>
+  <rect x="0" y="148" width="900" height="452" fill="url(#strata)"/>
+  <path d="M0 198 C150 183 260 205 410 192 C570 178 700 205 900 188" fill="none" stroke="#b89d72" stroke-opacity="0.10" stroke-width="1.2"/>
+  <path d="M0 254 C140 239 280 258 420 244 C580 228 720 250 900 238" fill="none" stroke="#b89d72" stroke-opacity="0.10" stroke-width="1.2"/>
+  <path d="M0 338 C160 320 320 345 470 328 C620 311 760 337 900 320" fill="none" stroke="#b89d72" stroke-opacity="0.10" stroke-width="1.2"/>
+  <path d="M0 512 C180 490 340 522 510 501 C670 481 790 508 900 492" fill="none" stroke="#b89d72" stroke-opacity="0.08" stroke-width="1.2"/>
+  <path d="M0 148 L900 148" stroke="#d4aa70" stroke-opacity="0.25" stroke-width="1"/>
+  <rect x="0" y="148" width="900" height="8" fill="url(#groundHatch)" opacity="0.5"/>
+
+  <!-- 深度标尺 -->
+  <g font-family="Microsoft YaHei, PingFang SC, sans-serif" fill="#8e887b" font-size="12">
+    <line x1="104" y1="120" x2="104" y2="580" stroke="#6d6558" stroke-opacity="0.4" stroke-dasharray="3 5"/>
+    <line x1="98" y1="120" x2="110" y2="120" stroke="#bca77f" stroke-opacity="0.7"/>
+    <line x1="98" y1="270" x2="110" y2="270" stroke="#bca77f" stroke-opacity="0.7"/>
+    <line x1="98" y1="430" x2="110" y2="430" stroke="#bca77f" stroke-opacity="0.7"/>
+    <text x="16" y="124">地表</text>
+    <text x="20" y="274">-900 m</text>
+    <text x="20" y="434">-980 m</text>
+  </g>
+
+  <!-- 主井井筒 -->
+  <rect x="149" y="120" width="22" height="310" fill="url(#shaft)" stroke="#6c7678" stroke-opacity="0.35" stroke-width="1"/>
+  <g stroke="#e5bf78" stroke-opacity="0.35" stroke-width="1">
+    <line x1="153" y1="128" x2="153" y2="430"/>
+    <line x1="167" y1="128" x2="167" y2="430"/>
+  </g>
+  <g stroke="#c6b08a" stroke-opacity="0.5" stroke-width="1">
+    <line x1="156" y1="128" x2="164" y2="128"/><line x1="156" y1="180" x2="164" y2="180"/><line x1="156" y1="232" x2="164" y2="232"/>
+    <line x1="156" y1="284" x2="164" y2="284"/><line x1="156" y1="336" x2="164" y2="336"/><line x1="156" y1="388" x2="164" y2="388"/>
+  </g>
+  <!-- 副井井筒 -->
+  <rect x="730" y="120" width="20" height="150" fill="url(#shaft)" stroke="#6c7678" stroke-opacity="0.35" stroke-width="1"/>
+  <line x1="734" y1="128" x2="734" y2="270" stroke="#e5bf78" stroke-opacity="0.3"/>
+  <line x1="746" y1="128" x2="746" y2="270" stroke="#e5bf78" stroke-opacity="0.3"/>
+  <!-- 回风井 -->
+  <rect x="810" y="120" width="20" height="150" fill="url(#shaft)" stroke="#6c7678" stroke-opacity="0.35" stroke-width="1"/>
+  <line x1="820" y1="126" x2="820" y2="268" stroke="#87d8ce" stroke-opacity="0.35" stroke-width="2" stroke-dasharray="2 5"/>
+
+  <!-- 巷道：-900 水平 -->
+  <rect x="160" y="258" width="660" height="26" rx="4" fill="url(#tunnel)" opacity="0.98"/>
+  <rect x="160" y="258" width="660" height="4" rx="2" fill="#22292b"/>
+  <path d="M170 277 H810" stroke="#d6b474" stroke-opacity="0.24" stroke-width="1" stroke-dasharray="18 16"/>
+  <!-- 巷道：-980 水平 -->
+  <rect x="160" y="418" width="660" height="27" rx="4" fill="url(#tunnel)" opacity="0.98"/>
+  <rect x="160" y="418" width="660" height="4" rx="2" fill="#22292b"/>
+  <path d="M170 438 H810" stroke="#d6b474" stroke-opacity="0.24" stroke-width="1" stroke-dasharray="18 16"/>
+  <!-- 联络巷 -->
+  <rect x="220" y="270" width="20" height="160" fill="url(#shaft)" opacity="0.72"/>
+  <rect x="420" y="270" width="20" height="160" fill="url(#shaft)" opacity="0.72"/>
+  <rect x="630" y="270" width="20" height="160" fill="url(#shaft)" opacity="0.72"/>
+  <rect x="790" y="270" width="20" height="160" fill="url(#shaft)" opacity="0.72"/>
+  <!-- 斜巷连接 -->
+  <path d="M160 284 L230 418" stroke="#4f585b" stroke-opacity="0.25" stroke-width="8" fill="none"/>
+  <path d="M160 284 L230 418" stroke="#d6b474" stroke-opacity="0.2" stroke-width="1" fill="none" stroke-dasharray="4 6"/>
+  <!-- 巷道灯带光晕 -->
+  <g filter="url(#softGlow)">
+    <circle cx="195" cy="270" r="18" fill="#f5c56b" opacity="0.07"/>
+    <circle cx="350" cy="270" r="18" fill="#f5c56b" opacity="0.07"/>
+    <circle cx="500" cy="270" r="18" fill="#f5c56b" opacity="0.07"/>
+    <circle cx="680" cy="270" r="18" fill="#f5c56b" opacity="0.07"/>
+    <circle cx="300" cy="430" r="18" fill="#f5c56b" opacity="0.07"/>
+    <circle cx="510" cy="430" r="18" fill="#f5c56b" opacity="0.07"/>
+    <circle cx="700" cy="430" r="18" fill="#f5c56b" opacity="0.07"/>
+  </g>
+  <g fill="#ffd48a" filter="url(#tinyGlow)">
+    <rect x="191" y="253" width="8" height="3" rx="1.5"/><rect x="346" y="253" width="8" height="3" rx="1.5"/>
+    <rect x="496" y="253" width="8" height="3" rx="1.5"/><rect x="676" y="253" width="8" height="3" rx="1.5"/>
+    <rect x="296" y="413" width="8" height="3" rx="1.5"/><rect x="506" y="413" width="8" height="3" rx="1.5"/>
+    <rect x="696" y="413" width="8" height="3" rx="1.5"/>
+  </g>
+  <!-- 巷道内小矿车/管路剪影 -->
+  <g fill="#0e1416" opacity="0.65">
+    <rect x="300" y="270" width="25" height="9" rx="2"/><circle cx="305" cy="281" r="3"/><circle cx="320" cy="281" r="3"/>
+    <rect x="665" y="430" width="26" height="10" rx="2"/><circle cx="671" cy="442" r="3"/><circle cx="686" cy="442" r="3"/>
+  </g>
+  <!-- 管路 -->
+  <path d="M300 286 H400" stroke="#6d7c80" stroke-opacity="0.5" stroke-width="3" stroke-linecap="round"/>
+  <path d="M300 290 H400" stroke="#4e5a5e" stroke-opacity="0.45" stroke-width="2" stroke-linecap="round"/>
+  <path d="M555 286 H640" stroke="#6d7c80" stroke-opacity="0.45" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- 井下巷道名称（淡） -->
+  <g font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="11" fill="#a8a28f" opacity="0.55">
+    <text x="178" y="246">-900m 运输大巷</text>
+    <text x="590" y="406">-980m 回风/运输巷</text>
+    <text x="180" y="490">深部采区 · 复合灾害重点监测</text>
+  </g>
+  <!-- 水仓区域示意 -->
+  <g opacity="0.65">
+    <path d="M195 455 C215 444 250 446 270 456 L270 480 L195 480 Z" fill="#15344a" stroke="#4f8bb0" stroke-opacity="0.4"/>
+    <path d="M199 460 C220 453 247 455 266 461" fill="none" stroke="#6fb8df" stroke-opacity="0.4" stroke-width="2"/>
+    <text x="202" y="500" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="10" fill="#80a9bb">水仓</text>
+  </g>
+  <!-- 图签 -->
+  <g font-family="Microsoft YaHei, PingFang SC, sans-serif">
+    <text x="808" y="566" text-anchor="end" font-size="10" fill="#827a6c">示意剖面 · 非按比例</text>
+  </g>
+</svg>
